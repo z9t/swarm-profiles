@@ -1,0 +1,12 @@
+model:
+  default: gpt-5.5
+  provider: openai-codex
+  base_url: https://chatgpt.com/backend-api/codex
+providers: {}
+agent:
+  max_turns: 60
+  gateway_timeout: 600
+display:
+  skin: desert-teal
+terminal:
+  backend: local

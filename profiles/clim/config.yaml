@@ -1,0 +1,30 @@
+model:
+  default: gpt-5.5
+  provider: openai-codex
+  base_url: https://chatgpt.com/backend-api/codex
+providers: {}
+agent:
+  max_turns: 90
+  gateway_timeout: 900
+  reasoning_effort: medium
+display:
+  skin: amber-gold
+terminal:
+  backend: docker
+  docker_image: clim-ds:latest
+  timeout: 300
+  lifetime_seconds: 600
+toolsets:
+  - hermes-cli
+  - code_execution
+mcp_servers:
+  influxdb-energy:
+    command: python3
+    args:
+      - /Users/max/.hermes/scripts/influxdb_energy_mcp.py
+    env:
+      INFLUXDB_HOST: "192.168.4.75"
+      INFLUXDB_PORT: "8086"
+      INFLUXDB_ORG: "Home"
+      INFLUXDB_BUCKET: "Home_energy/Home"
+    timeout: 60
