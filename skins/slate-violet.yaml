@@ -1,0 +1,14 @@
+name: slate-violet
+description: Cass's knowledge profile — slate grey, violet accent
+colors:
+  banner_border: "#708090"
+  banner_title: "#B0C4DE"
+  banner_accent: "#9370DB"
+  banner_dim: "#696969"
+  banner_text: "#F0F8FF"
+  ui_accent: "#9370DB"
+  ui_label: "#7B68EE"
+  ui_ok: "#4caf50"
+  ui_error: "#ef5350"
+  ui_warn: "#ffa726"
+  prompt: "#E6E6FA"

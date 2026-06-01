@@ -1,0 +1,14 @@
+name: desert-teal
+description: Eva's communications profile — desert sand, cool teal
+colors:
+  banner_border: "#008B8B"
+  banner_title: "#00CED1"
+  banner_accent: "#20B2AA"
+  banner_dim: "#5F9EA0"
+  banner_text: "#F5DEB3"
+  ui_accent: "#20B2AA"
+  ui_label: "#48D1CC"
+  ui_ok: "#4caf50"
+  ui_error: "#ef5350"
+  ui_warn: "#ffa726"
+  prompt: "#E0FFFF"

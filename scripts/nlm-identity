@@ -1,0 +1,2 @@
+#!/bin/bash
+exec python3 /Users/max/.hermes/scripts/nlm_identity_mcp.py "$@"
